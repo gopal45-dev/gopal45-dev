@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- Animated Gradient Wave Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e1b4b,100:312e81&height=200&section=header&text=Gopal%20Gupta&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Student%20%7C%20AI%2FML%2C%20Spring%20Boot%20%26%20Full-Stack%20Dev&descAlignY=60&descSize=18" width="100%" />
+# 👾 Gopal Gupta
+### `Student | AI/ML, Spring Boot & Full-Stack Dev`
 
 </div>
 
