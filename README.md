@@ -33,10 +33,9 @@
 
 ---
 
-### 🏙️ 3D Contribution City
+### 📈 Contribution Activity Graph
 <div align="center">
-  <!-- Generated via GitHub Action (yoshi389111/github-profile-3d-contrib) -->
-  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Graph" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gopal45-dev&theme=tokyo-night&hide_border=true" alt="Contribution Activity Graph" width="100%" />
 </div>
 
 ---
@@ -116,5 +115,5 @@
 ---
 
 <div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=gopal45-dev.gopal45-dev" alt="Profile Views" />
+  <img src="https://count.getloli.com/@gopal45-dev?name=gopal45-dev&theme=7segment&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto" alt="Profile Views" />
 </div>
