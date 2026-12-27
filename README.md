@@ -5,6 +5,7 @@
 
 </div>
 
+
 <table>
   <tr>
     <td width="30%" align="center">
@@ -98,14 +99,6 @@
 | **AI-teaching-assistant** | `TypeScript`, `React`, `AI` | AI-powered interactive learning platform with voice/text explanations. | [Source Code](https://github.com/gopal45-dev/AI-teaching-assistant) |
 | **StudyForge** | `Full-Stack`, `Web` | Focused study & productivity platform for students. | [Source Code](https://github.com/gopal45-dev/StudyForge) |
 | **Campus-Equipment-Lending** | `React`, `Node.js`, `Database` | Campus equipment tracking and lending management system. | [Source Code](https://github.com/gopal45-dev/Campus-Equipment-Lending) |
-
----
-
-### 🏆 GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=gopal45-dev&theme=radical&no-frame=false&no-bg=true&margin-w=4" alt="GitHub Trophies" />
-</div>
 
 ---
 
