@@ -36,7 +36,7 @@
 ### 🏙️ 3D Contribution City
 <div align="center">
   <!-- Generated via GitHub Action (yoshi389111/github-profile-3d-contrib) -->
-  <img src="https://raw.githubusercontent.com/gopal45-dev/gopal45-dev/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Graph" width="100%" />
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Graph" width="100%" />
 </div>
 
 ---
