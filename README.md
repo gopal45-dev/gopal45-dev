@@ -9,7 +9,7 @@
 <table>
   <tr>
     <td width="30%" align="center">
-      <img src="https://github.com/gopal45-dev.png" width="190" alt="Gopal Gupta" /><br/>
+      <img src="./GOPAL%20PHOTO.jpeg" width="190" alt="Gopal Gupta" /><br/>
       <sub><b>GOPAL GUPTA // DEV</b></sub>
     </td>
     <td width="70%">
